@@ -1,16 +1,15 @@
 import React from 'react';
-// Asumsi: Interface Room ini di-export dari RoomCatalog.tsx atau file terpisah
+
 import type { Room } from '../types/room'; 
 
 // 1. DEFINISI TYPE PROPS
 type RoomCardProps = {
-  room: Room;                       // Menggunakan interface Room yang sudah dibuat
-  onShowDetailPanel: () => void;    // Fungsi yang tidak menerima argumen dan tidak me-return apapun
-  actionsSlot?: React.ReactNode;    // Tanda "?" berarti opsional. ReactNode adalah tipe untuk elemen JSX apa pun.
+  room: Room;                      
+  onShowDetailPanel: () => void;    
+  actionsSlot?: React.ReactNode;    
 };
 
-// 2. PENERAPAN PADA KOMPONEN
-// Kita menyematkan : RoomCardProps langsung setelah destrukturisasi objek props
+
 export default function RoomCard({ room, onShowDetailPanel, actionsSlot }: RoomCardProps) {
   return (
     <div className="px-2 py-2 rounded-lg shadow-[0_15px_40px_rgba(0,0,0,0.15)] border hover:border-gray-400 transition-all">
